@@ -1,0 +1,8 @@
+{
+  "name": "Drops of Love",
+  "short_name": "Love",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff5fa",
+  "theme_color": "#ff66a3"
+}

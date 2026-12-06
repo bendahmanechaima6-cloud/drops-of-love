@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Drops of Love ❤️</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+    <link rel="manifest"
+      href="{{ url_for('static', filename='manifest.json') }}">
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💖 Drops of Love 💖</h1>
+
+    <div class="cat">😺</div>
+
+    <p>Happy Birthday Sis 🎂</p>
+
+    <progress id="progressBar"
+              value="0"
+              max="2000">
+    </progress>
+
+    <h2 id="counter">
+        0 / 2000 ml
+    </h2>
+
+    <p id="message">
+        💖 Ready for your first glass?
+    </p>
+
+    <button onclick="addWater()">
+        💧 +250 ml
+    </button>
+
+    <br><br>
+
+    <button onclick="openLetter()">
+        💌 Secret Letter
+    </button>
+<br><br>
+
+<button onclick="enableNotifications()">
+    🔔 Enable Notifications
+</button>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+
+</html>
