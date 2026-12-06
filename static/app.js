@@ -85,3 +85,17 @@ function enableNotifications() {
         });
 
 }
+setInterval(function(){
+
+    if(Notification.permission === "granted"){
+
+        new Notification(
+            "💧 Drops of Love",
+            {
+                body: "Time to drink some water ❤️"
+            }
+        );
+
+    }
+
+}, 3600000);
